@@ -1,0 +1,56 @@
+{
+    "hi": {
+        "im": 1
+    },
+    "im": {
+        "jewin": 1
+    },
+    "hi im": {
+        "jewin": 1
+    },
+    "i": {
+        "am": 1
+    },
+    "am": {
+        "at": 2
+    },
+    "i am": {
+        "at": 2
+    },
+    "at": {
+        "class": 1,
+        "gym": 3
+    },
+    "am at": {
+        "class": 1,
+        "gym": 2
+    },
+    "i am at": {
+        "class": 1,
+        "gym": 2
+    },
+    "iam": {
+        "at": 1
+    },
+    "iam at": {
+        "gym": 1
+    },
+    "you": {
+        "re": 1
+    },
+    "re": {
+        "looking": 1
+    },
+    "you re": {
+        "looking": 1
+    },
+    "looking": {
+        "beautiful": 1
+    },
+    "re looking": {
+        "beautiful": 1
+    },
+    "you re looking": {
+        "beautiful": 1
+    }
+}
